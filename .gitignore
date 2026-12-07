@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and scratch files
+*.log
+results_backup/
+
+# Only track the final paper, not the drafts, templates or copies
+report/*
+!report/CPU5006.docx
