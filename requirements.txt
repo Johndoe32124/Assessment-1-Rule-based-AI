@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Only needed if you delete data/car.csv and want to download the data.
+# The pipeline runs offline with the bundled CSV.
+ucimlrepo
