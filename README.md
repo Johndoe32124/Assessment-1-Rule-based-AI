@@ -44,7 +44,6 @@ RB_AI_Research/
   run_all.py                one command to run everything
   src/                      the Python modules
   data/car.csv              bundled dataset
-  results/                  generated tables, rules and figures
 ```
 
 ## Files
