@@ -1,3 +1,6 @@
+
+# extract_leaf_rules and rules_to_text were bug fixed and error checked with AI
+
 from dataclasses import dataclass
 
 import numpy as np
